@@ -85,7 +85,7 @@ function App() {
   }
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Navbar
         cart={cart}
         cartCount={cartCount}
